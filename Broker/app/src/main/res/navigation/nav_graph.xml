@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/whatToBuyFragment">
+
+    <fragment
+        android:id="@+id/whatToBuyFragment"
+        android:name="com.example.broker.ui.WhatToBuyFragment"
+        android:label="Что купить" >
+        <action
+            android:id="@+id/action_whatToBuyFragment_to_stockListFragment"
+            app:destination="@id/stockListFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stockListFragment"
+        android:name="com.example.broker.ui.StockListFragment"
+        android:label="Акции" >
+
+        <action
+            android:id="@+id/action_stockListFragment_to_stockDetailFragment"
+            app:destination="@id/stockDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stockDetailFragment"
+        android:name="com.example.broker.ui.StockDetailFragment"
+        android:label="Детали акции" >
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.broker.ui.AboutFragment"
+        android:label="О разработчиках" />
+
+</navigation>

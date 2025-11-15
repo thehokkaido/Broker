@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+
+        <ImageView
+            android:id="@+id/developer_image"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/my_photo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Разработано Satoshi Nakamoto, человеком (или группой людей) увлечённых мобильной разработкой и финансовыми технологиями. Мы приследуем интересы создавать интуитивно понятные и функциональные приложения для управления акциями и другими отраслями фондового рынка."
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp"
+            android:gravity="center" />
+
+
+        <TextView
+            android:id="@+id/email_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="\n\n\nЭлектронная почта для связи: \n\nprofeseonale@yandex.ru"
+            android:textColor="@color/primary"
+            android:textSize="20sp"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/github_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="\n\n\nhttps://github.com/your-username/your-repo"
+            android:textColor="@color/primary"
+            android:textSize="20sp"
+            android:layout_marginTop="8dp"
+            android:autoLink="web" />
+
+    </LinearLayout>
+
+</ScrollView>
